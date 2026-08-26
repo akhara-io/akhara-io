@@ -1,3 +1,1 @@
-```
-research & development @stingrai
-```
+hey, hi, hello
